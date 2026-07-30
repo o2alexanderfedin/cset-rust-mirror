@@ -140,15 +140,10 @@ pub(crate) extern "C" fn xxh64_finalize(mut h64: XxhU64,
     while len > 0 as u64 {
         h64 ^=
             (unsafe {
-                        *{
-                                let __p = &mut ptr;
-                                let __t = *__p;
-                                *__p = unsafe { (*__p).offset(1) };
-                                __t
-                            }
+                        *{ let __old = ptr; ptr = unsafe { ptr.offset(1) }; __old }
                     } as u64).wrapping_mul(XXH_PRIME64_5 as u64);
         h64 = xxh_rotl64(h64, 11).wrapping_mul(XXH_PRIME64_1 as u64);
-        { let __p = &mut len; *__p = (*__p).wrapping_sub(1); *__p };
+        len = len.wrapping_sub(1);
     }
     return xxh64_avalanche(h64);
 }

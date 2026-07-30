@@ -87,12 +87,7 @@ pub(crate) extern "C" fn test__cset_init() -> () {
                             };
                             break '__c7;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -206,12 +201,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                             };
                             break '__c11;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -319,12 +309,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                     };
                                     break '__c16;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -344,12 +329,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c17;
                                     }
                                     '__b18: loop {
@@ -421,12 +401,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -537,12 +512,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                         }
                                         if !(0 != 0) { break '__b18; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c17;
                                 }
                             }
@@ -599,12 +569,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -803,12 +768,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                     };
                                     break '__c26;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -828,12 +788,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c27;
                                     }
                                     '__b28: loop {
@@ -905,12 +860,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -1021,12 +971,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                         }
                                         if !(0 != 0) { break '__b28; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c27;
                                 }
                             }
@@ -1083,12 +1028,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -1287,12 +1227,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                     };
                                     break '__c36;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -1312,12 +1247,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c37;
                                     }
                                     '__b38: loop {
@@ -1389,12 +1319,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -1505,12 +1430,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                         }
                                         if !(0 != 0) { break '__b38; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c37;
                                 }
                             }
@@ -1567,12 +1487,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -1762,12 +1677,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                     };
                                     break '__c46;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -1787,12 +1697,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c47;
                                     }
                                     '__b48: loop {
@@ -1864,12 +1769,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -1980,12 +1880,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                         }
                                         if !(0 != 0) { break '__b48; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c47;
                                 }
                             }
@@ -2042,12 +1937,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -2237,12 +2127,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                     };
                                     break '__c56;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -2262,12 +2147,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c57;
                                     }
                                     '__b58: loop {
@@ -2339,12 +2219,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -2455,12 +2330,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                         }
                                         if !(0 != 0) { break '__b58; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c57;
                                 }
                             }
@@ -2517,12 +2387,7 @@ pub(crate) extern "C" fn test__cset_add() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -2702,12 +2567,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                             };
                             break '__c65;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -2816,12 +2676,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                     };
                                     break '__c70;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -2841,12 +2696,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c71;
                                     }
                                     '__b72: loop {
@@ -2918,12 +2768,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -3034,12 +2879,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                         }
                                         if !(0 != 0) { break '__b72; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c71;
                                 }
                             }
@@ -3096,12 +2936,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -3292,12 +3127,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                     };
                                     break '__c80;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -3317,12 +3147,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c81;
                                     }
                                     '__b82: loop {
@@ -3394,12 +3219,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -3510,12 +3330,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                         }
                                         if !(0 != 0) { break '__b82; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c81;
                                 }
                             }
@@ -3572,12 +3387,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -3708,12 +3518,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -3844,12 +3649,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -3970,12 +3770,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -4150,12 +3945,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                     };
                                     break '__c99;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -4175,12 +3965,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c100;
                                     }
                                     '__b101: loop {
@@ -4252,12 +4037,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -4368,12 +4148,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                         }
                                         if !(0 != 0) { break '__b101; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c100;
                                 }
                             }
@@ -4430,12 +4205,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -4572,12 +4342,7 @@ pub(crate) extern "C" fn test__cset_contains() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -4750,12 +4515,7 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                             };
                             break '__c111;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -4869,12 +4629,7 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                                                 };
                                                 break '__c117;
                                             }
-                                            {
-                                                let __p = &mut i;
-                                                let __t = *__p;
-                                                *__p = (*__p).wrapping_add(1);
-                                                __t
-                                            };
+                                            i = i.wrapping_add(1);
                                         }
                                     }
                                     unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -4894,12 +4649,7 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                                                                     }).pi
                                                     };
                                                 if pi == 0 || pi == -1 {
-                                                    {
-                                                        let __p = &mut current_index;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    current_index = current_index.wrapping_add(1);
                                                     break '__c118;
                                                 }
                                                 '__b119: loop {
@@ -4971,12 +4721,7 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                                                                     index =
                                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                    {
-                                                                        let __p = &mut iteration;
-                                                                        let __t = *__p;
-                                                                        *__p = (*__p).wrapping_add(1);
-                                                                        __t
-                                                                    };
+                                                                    iteration = iteration.wrapping_add(1);
                                                                     if unsafe {
                                                                                     (*unsafe {
                                                                                                     &mut *unsafe {
@@ -5087,12 +4832,7 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                                                     }
                                                     if !(0 != 0) { break '__b119; }
                                                 }
-                                                {
-                                                    let __p = &mut current_index;
-                                                    let __t = *__p;
-                                                    *__p = (*__p).wrapping_add(1);
-                                                    __t
-                                                };
+                                                current_index = current_index.wrapping_add(1);
                                                 break '__c118;
                                             }
                                         }
@@ -5149,12 +4889,7 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                                             index =
                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                            {
-                                                let __p = &mut iteration;
-                                                let __t = *__p;
-                                                *__p = (*__p).wrapping_add(1);
-                                                __t
-                                            };
+                                            iteration = iteration.wrapping_add(1);
                                             if unsafe {
                                                             (*unsafe {
                                                                             &mut *unsafe {
@@ -5246,16 +4981,11 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                 }
                 break '__c112;
             }
-            {
-                let __p = &mut i;
-                let __t = *__p;
-                *__p = (*__p).wrapping_add(1);
-                __t
-            };
+            i = i.wrapping_add(1);
         }
     }
     let mut iterator: CsetIteratorCsetIntTN24csetIteratorCsetIntT =
-        unsafe { core::mem::zeroed() };
+        CsetIteratorCsetIntTN24csetIteratorCsetIntT::default();
     '__b123: loop {
         '__c123: loop {
             unsafe { (*&mut iterator).c = &mut cset_int };
@@ -5376,12 +5106,7 @@ pub(crate) extern "C" fn test__cset_iteration() -> () {
                                             index =
                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                            {
-                                                let __p = &mut iteration;
-                                                let __t = *__p;
-                                                *__p = (*__p).wrapping_add(1);
-                                                __t
-                                            };
+                                            iteration = iteration.wrapping_add(1);
                                             if unsafe {
                                                         (*unsafe {
                                                                         &mut *unsafe {
@@ -5549,12 +5274,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                             };
                             break '__c133;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -5663,12 +5383,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                     };
                                     break '__c138;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -5688,12 +5403,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c139;
                                     }
                                     '__b140: loop {
@@ -5765,12 +5475,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -5881,12 +5586,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                         }
                                         if !(0 != 0) { break '__b140; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c139;
                                 }
                             }
@@ -5943,12 +5643,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -6139,12 +5834,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                     };
                                     break '__c148;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -6164,12 +5854,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c149;
                                     }
                                     '__b150: loop {
@@ -6241,12 +5926,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -6357,12 +6037,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                         }
                                         if !(0 != 0) { break '__b150; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c149;
                                 }
                             }
@@ -6419,12 +6094,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -6615,12 +6285,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                     };
                                     break '__c158;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -6640,12 +6305,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c159;
                                     }
                                     '__b160: loop {
@@ -6717,12 +6377,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -6833,12 +6488,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                         }
                                         if !(0 != 0) { break '__b160; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c159;
                                 }
                             }
@@ -6895,12 +6545,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -7100,12 +6745,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                     };
                                     break '__c168;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -7125,12 +6765,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c169;
                                     }
                                     '__b170: loop {
@@ -7202,12 +6837,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -7318,12 +6948,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                         }
                                         if !(0 != 0) { break '__b170; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c169;
                                 }
                             }
@@ -7380,12 +7005,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -7492,6 +7112,7 @@ pub(crate) extern "C" fn test__cset_unique() -> () {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct NodeT {
     pub(crate) x: i32,
     pub(crate) y: i32,
@@ -7582,12 +7203,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                             };
                             break '__c177;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -7696,12 +7312,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                     };
                                     break '__c182;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_node).bucket_size = 0 as u64 };
@@ -7721,12 +7332,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c183;
                                     }
                                     '__b184: loop {
@@ -7798,12 +7404,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -7914,12 +7515,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                         }
                                         if !(0 != 0) { break '__b184; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c183;
                                 }
                             }
@@ -7978,12 +7574,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -8184,12 +7775,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                     };
                                     break '__c192;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_node).bucket_size = 0 as u64 };
@@ -8209,12 +7795,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c193;
                                     }
                                     '__b194: loop {
@@ -8286,12 +7867,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -8402,12 +7978,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                         }
                                         if !(0 != 0) { break '__b194; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c193;
                                 }
                             }
@@ -8466,12 +8037,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -8672,12 +8238,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                     };
                                     break '__c202;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_node).bucket_size = 0 as u64 };
@@ -8697,12 +8258,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c203;
                                     }
                                     '__b204: loop {
@@ -8774,12 +8330,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -8890,12 +8441,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                         }
                                         if !(0 != 0) { break '__b204; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c203;
                                 }
                             }
@@ -8954,12 +8500,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -9160,12 +8701,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                     };
                                     break '__c212;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_node).bucket_size = 0 as u64 };
@@ -9185,12 +8721,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c213;
                                     }
                                     '__b214: loop {
@@ -9262,12 +8793,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -9378,12 +8904,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                         }
                                         if !(0 != 0) { break '__b214; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c213;
                                 }
                             }
@@ -9442,12 +8963,7 @@ pub(crate) extern "C" fn test__cset_struct() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -9637,12 +9153,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                             };
                             break '__c221;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -9751,12 +9262,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                     };
                                     break '__c226;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -9776,12 +9282,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c227;
                                     }
                                     '__b228: loop {
@@ -9853,12 +9354,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -9969,12 +9465,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                         }
                                         if !(0 != 0) { break '__b228; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c227;
                                 }
                             }
@@ -10031,12 +9522,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -10227,12 +9713,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                     };
                                     break '__c236;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -10252,12 +9733,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c237;
                                     }
                                     '__b238: loop {
@@ -10329,12 +9805,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -10445,12 +9916,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                         }
                                         if !(0 != 0) { break '__b238; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c237;
                                 }
                             }
@@ -10507,12 +9973,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -10703,12 +10164,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                     };
                                     break '__c246;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -10728,12 +10184,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c247;
                                     }
                                     '__b248: loop {
@@ -10805,12 +10256,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -10921,12 +10367,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                         }
                                         if !(0 != 0) { break '__b248; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c247;
                                 }
                             }
@@ -10983,12 +10424,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -11130,12 +10566,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -11270,12 +10701,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -11410,12 +10836,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -11509,7 +10930,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
     } else { { let _ = 0; } };
     let mut iterator:
             TestCsetRemoveCsetIteratorCsetIntTN42testCsetRemoveCsetIteratorCsetIntT =
-        unsafe { core::mem::zeroed() };
+        TestCsetRemoveCsetIteratorCsetIntTN42testCsetRemoveCsetIteratorCsetIntT::default();
     '__b261: loop {
         '__c261: loop {
             unsafe { (*&mut iterator).c = &mut cset_int };
@@ -11636,12 +11057,7 @@ pub(crate) extern "C" fn test__cset_remove() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -11823,12 +11239,7 @@ pub(crate) extern "C" fn test__cset_resize() -> () {
                             };
                             break '__c271;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -11942,12 +11353,7 @@ pub(crate) extern "C" fn test__cset_resize() -> () {
                                                 };
                                                 break '__c277;
                                             }
-                                            {
-                                                let __p = &mut i;
-                                                let __t = *__p;
-                                                *__p = (*__p).wrapping_add(1);
-                                                __t
-                                            };
+                                            i = i.wrapping_add(1);
                                         }
                                     }
                                     unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -11967,12 +11373,7 @@ pub(crate) extern "C" fn test__cset_resize() -> () {
                                                                     }).pi
                                                     };
                                                 if pi == 0 || pi == -1 {
-                                                    {
-                                                        let __p = &mut current_index;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    current_index = current_index.wrapping_add(1);
                                                     break '__c278;
                                                 }
                                                 '__b279: loop {
@@ -12044,12 +11445,7 @@ pub(crate) extern "C" fn test__cset_resize() -> () {
                                                                     index =
                                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                    {
-                                                                        let __p = &mut iteration;
-                                                                        let __t = *__p;
-                                                                        *__p = (*__p).wrapping_add(1);
-                                                                        __t
-                                                                    };
+                                                                    iteration = iteration.wrapping_add(1);
                                                                     if unsafe {
                                                                                     (*unsafe {
                                                                                                     &mut *unsafe {
@@ -12160,12 +11556,7 @@ pub(crate) extern "C" fn test__cset_resize() -> () {
                                                     }
                                                     if !(0 != 0) { break '__b279; }
                                                 }
-                                                {
-                                                    let __p = &mut current_index;
-                                                    let __t = *__p;
-                                                    *__p = (*__p).wrapping_add(1);
-                                                    __t
-                                                };
+                                                current_index = current_index.wrapping_add(1);
                                                 break '__c278;
                                             }
                                         }
@@ -12222,12 +11613,7 @@ pub(crate) extern "C" fn test__cset_resize() -> () {
                                             index =
                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                            {
-                                                let __p = &mut iteration;
-                                                let __t = *__p;
-                                                *__p = (*__p).wrapping_add(1);
-                                                __t
-                                            };
+                                            iteration = iteration.wrapping_add(1);
                                             if unsafe {
                                                             (*unsafe {
                                                                             &mut *unsafe {
@@ -12319,7 +11705,7 @@ pub(crate) extern "C" fn test__cset_resize() -> () {
                 }
                 break '__c272;
             }
-            { let __p = &mut i; let __t = *__p; *__p += 1; __t };
+            i += 1;
         }
     }
     unsafe {
@@ -12413,12 +11799,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                             };
                             break '__c286;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -12527,12 +11908,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                     };
                                     break '__c291;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -12552,12 +11928,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c292;
                                     }
                                     '__b293: loop {
@@ -12629,12 +12000,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -12745,12 +12111,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                         }
                                         if !(0 != 0) { break '__b293; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c292;
                                 }
                             }
@@ -12807,12 +12168,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -13003,12 +12359,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                     };
                                     break '__c301;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -13028,12 +12379,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c302;
                                     }
                                     '__b303: loop {
@@ -13105,12 +12451,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -13221,12 +12562,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                         }
                                         if !(0 != 0) { break '__b303; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c302;
                                 }
                             }
@@ -13283,12 +12619,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -13479,12 +12810,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                     };
                                     break '__c311;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -13504,12 +12830,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c312;
                                     }
                                     '__b313: loop {
@@ -13581,12 +12902,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -13697,12 +13013,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                         }
                                         if !(0 != 0) { break '__b313; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c312;
                                 }
                             }
@@ -13759,12 +13070,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -13902,12 +13208,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14028,12 +13329,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14154,12 +13450,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14276,12 +13567,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14411,12 +13697,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14533,12 +13814,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14668,12 +13944,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14799,12 +14070,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -14939,12 +14205,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -15079,12 +14340,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -15282,12 +14538,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                 };
                                                 break '__c352;
                                             }
-                                            {
-                                                let __p = &mut i;
-                                                let __t = *__p;
-                                                *__p = (*__p).wrapping_add(1);
-                                                __t
-                                            };
+                                            i = i.wrapping_add(1);
                                         }
                                     }
                                     unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -15307,12 +14558,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                                     }).pi
                                                     };
                                                 if pi == 0 || pi == -1 {
-                                                    {
-                                                        let __p = &mut current_index;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    current_index = current_index.wrapping_add(1);
                                                     break '__c353;
                                                 }
                                                 '__b354: loop {
@@ -15384,12 +14630,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                                     index =
                                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                    {
-                                                                        let __p = &mut iteration;
-                                                                        let __t = *__p;
-                                                                        *__p = (*__p).wrapping_add(1);
-                                                                        __t
-                                                                    };
+                                                                    iteration = iteration.wrapping_add(1);
                                                                     if unsafe {
                                                                                     (*unsafe {
                                                                                                     &mut *unsafe {
@@ -15500,12 +14741,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                                     }
                                                     if !(0 != 0) { break '__b354; }
                                                 }
-                                                {
-                                                    let __p = &mut current_index;
-                                                    let __t = *__p;
-                                                    *__p = (*__p).wrapping_add(1);
-                                                    __t
-                                                };
+                                                current_index = current_index.wrapping_add(1);
                                                 break '__c353;
                                             }
                                         }
@@ -15562,12 +14798,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                                             index =
                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                            {
-                                                let __p = &mut iteration;
-                                                let __t = *__p;
-                                                *__p = (*__p).wrapping_add(1);
-                                                __t
-                                            };
+                                            iteration = iteration.wrapping_add(1);
                                             if unsafe {
                                                             (*unsafe {
                                                                             &mut *unsafe {
@@ -15659,7 +14890,7 @@ pub(crate) extern "C" fn test__default_bytes_comparator() -> () {
                 }
                 break '__c347;
             }
-            { let __p = &mut i; let __t = *__p; *__p += 1; __t };
+            i += 1;
         }
     }
     if !(unsafe { (*&mut cset_int).bucket_size } == 2000 as u64) as i32 as i64
@@ -15780,12 +15011,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                             };
                             break '__c361;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -15897,12 +15123,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                     };
                                     break '__c366;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_node).bucket_size = 0 as u64 };
@@ -15922,12 +15143,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c367;
                                     }
                                     '__b368: loop {
@@ -15999,12 +15215,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -16115,12 +15326,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                         }
                                         if !(0 != 0) { break '__b368; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c367;
                                 }
                             }
@@ -16179,12 +15385,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -16377,12 +15578,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                     };
                                     break '__c376;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_node).bucket_size = 0 as u64 };
@@ -16402,12 +15598,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c377;
                                     }
                                     '__b378: loop {
@@ -16479,12 +15670,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -16595,12 +15781,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                         }
                                         if !(0 != 0) { break '__b378; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c377;
                                 }
                             }
@@ -16659,12 +15840,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -16866,12 +16042,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                     };
                                     break '__c386;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_node).bucket_size = 0 as u64 };
@@ -16891,12 +16062,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c387;
                                     }
                                     '__b388: loop {
@@ -16968,12 +16134,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -17084,12 +16245,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                         }
                                         if !(0 != 0) { break '__b388; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c387;
                                 }
                             }
@@ -17148,12 +16304,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -17298,12 +16449,7 @@ pub(crate) extern "C" fn test__custom_comparator() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -17486,12 +16632,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                             };
                             break '__c398;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -17599,12 +16740,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                     };
                                     break '__c403;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -17624,12 +16760,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c404;
                                     }
                                     '__b405: loop {
@@ -17701,12 +16832,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -17817,12 +16943,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                         }
                                         if !(0 != 0) { break '__b405; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c404;
                                 }
                             }
@@ -17879,12 +17000,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -18074,12 +17190,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                     };
                                     break '__c413;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -18099,12 +17210,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c414;
                                     }
                                     '__b415: loop {
@@ -18176,12 +17282,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -18292,12 +17393,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                         }
                                         if !(0 != 0) { break '__b415; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c414;
                                 }
                             }
@@ -18354,12 +17450,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -18549,12 +17640,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                     };
                                     break '__c423;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -18574,12 +17660,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c424;
                                     }
                                     '__b425: loop {
@@ -18651,12 +17732,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -18767,12 +17843,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                         }
                                         if !(0 != 0) { break '__b425; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c424;
                                 }
                             }
@@ -18829,12 +17900,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -19013,12 +18079,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                             };
                             break '__c432;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -19135,12 +18196,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                     };
                                     break '__c437;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int).bucket_size = 0 as u64 };
@@ -19160,12 +18216,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c438;
                                     }
                                     '__b439: loop {
@@ -19237,12 +18288,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -19353,12 +18399,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                         }
                                         if !(0 != 0) { break '__b439; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c438;
                                 }
                             }
@@ -19415,12 +18456,7 @@ pub(crate) extern "C" fn test__cset_clear() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -19618,12 +18654,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                             };
                             break '__c446;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -19717,12 +18748,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                             };
                             break '__c450;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -19834,12 +18860,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                     };
                                     break '__c455;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_a).bucket_size = 0 as u64 };
@@ -19859,12 +18880,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c456;
                                     }
                                     '__b457: loop {
@@ -19936,12 +18952,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -20052,12 +19063,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                         }
                                         if !(0 != 0) { break '__b457; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c456;
                                 }
                             }
@@ -20118,12 +19124,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -20317,12 +19318,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                     };
                                     break '__c465;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_a).bucket_size = 0 as u64 };
@@ -20342,12 +19338,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c466;
                                     }
                                     '__b467: loop {
@@ -20419,12 +19410,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -20535,12 +19521,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                         }
                                         if !(0 != 0) { break '__b467; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c466;
                                 }
                             }
@@ -20601,12 +19582,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -20800,12 +19776,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                     };
                                     break '__c475;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_a).bucket_size = 0 as u64 };
@@ -20825,12 +19796,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c476;
                                     }
                                     '__b477: loop {
@@ -20902,12 +19868,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -21018,12 +19979,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                         }
                                         if !(0 != 0) { break '__b477; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c476;
                                 }
                             }
@@ -21084,12 +20040,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -21283,12 +20234,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                     };
                                     break '__c485;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -21308,12 +20254,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c486;
                                     }
                                     '__b487: loop {
@@ -21385,12 +20326,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -21501,12 +20437,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                         }
                                         if !(0 != 0) { break '__b487; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c486;
                                 }
                             }
@@ -21567,12 +20498,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -21766,12 +20692,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                     };
                                     break '__c495;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -21791,12 +20712,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c496;
                                     }
                                     '__b497: loop {
@@ -21868,12 +20784,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -21984,12 +20895,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                         }
                                         if !(0 != 0) { break '__b497; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c496;
                                 }
                             }
@@ -22050,12 +20956,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -22249,12 +21150,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                     };
                                     break '__c505;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -22274,12 +21170,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c506;
                                     }
                                     '__b507: loop {
@@ -22351,12 +21242,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -22467,12 +21353,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                         }
                                         if !(0 != 0) { break '__b507; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c506;
                                 }
                             }
@@ -22533,12 +21414,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -22708,12 +21584,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                             };
                             break '__c514;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -22808,12 +21679,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -22981,12 +21847,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                             };
                                                             break '__c524;
                                                         }
-                                                        {
-                                                            let __p = &mut i;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        i = i.wrapping_add(1);
                                                     }
                                                 }
                                                 unsafe { (*&mut result).bucket_size = 0 as u64 };
@@ -23006,12 +21867,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                                                 }).pi
                                                                 };
                                                             if pi == 0 || pi == -1 {
-                                                                {
-                                                                    let __p = &mut current_index;
-                                                                    let __t = *__p;
-                                                                    *__p = (*__p).wrapping_add(1);
-                                                                    __t
-                                                                };
+                                                                current_index = current_index.wrapping_add(1);
                                                                 break '__c525;
                                                             }
                                                             '__b526: loop {
@@ -23083,12 +21939,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                                                 index =
                                                                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                                {
-                                                                                    let __p = &mut iteration;
-                                                                                    let __t = *__p;
-                                                                                    *__p = (*__p).wrapping_add(1);
-                                                                                    __t
-                                                                                };
+                                                                                iteration = iteration.wrapping_add(1);
                                                                                 if unsafe {
                                                                                                 (*unsafe {
                                                                                                                 &mut *unsafe {
@@ -23197,12 +22048,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                                 }
                                                                 if !(0 != 0) { break '__b526; }
                                                             }
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c525;
                                                         }
                                                     }
@@ -23269,12 +22115,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -23365,12 +22206,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                         }
                         break '__c516;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c515;
@@ -23489,12 +22325,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                     };
                                     break '__c534;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -23514,12 +22345,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c535;
                                     }
                                     '__b536: loop {
@@ -23591,12 +22417,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -23707,12 +22528,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                         }
                                         if !(0 != 0) { break '__b536; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c535;
                                 }
                             }
@@ -23773,12 +22589,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -23955,12 +22766,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -24128,12 +22934,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                             };
                                                             break '__c549;
                                                         }
-                                                        {
-                                                            let __p = &mut i;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        i = i.wrapping_add(1);
                                                     }
                                                 }
                                                 unsafe { (*&mut result).bucket_size = 0 as u64 };
@@ -24153,12 +22954,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                                                 }).pi
                                                                 };
                                                             if pi == 0 || pi == -1 {
-                                                                {
-                                                                    let __p = &mut current_index;
-                                                                    let __t = *__p;
-                                                                    *__p = (*__p).wrapping_add(1);
-                                                                    __t
-                                                                };
+                                                                current_index = current_index.wrapping_add(1);
                                                                 break '__c550;
                                                             }
                                                             '__b551: loop {
@@ -24230,12 +23026,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                                                 index =
                                                                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                                {
-                                                                                    let __p = &mut iteration;
-                                                                                    let __t = *__p;
-                                                                                    *__p = (*__p).wrapping_add(1);
-                                                                                    __t
-                                                                                };
+                                                                                iteration = iteration.wrapping_add(1);
                                                                                 if unsafe {
                                                                                                 (*unsafe {
                                                                                                                 &mut *unsafe {
@@ -24344,12 +23135,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                                 }
                                                                 if !(0 != 0) { break '__b551; }
                                                             }
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c550;
                                                         }
                                                     }
@@ -24416,12 +23202,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -24512,12 +23293,7 @@ pub(crate) extern "C" fn test__cset_intersection() -> () {
                         }
                         break '__c541;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c540;
@@ -24639,12 +23415,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                             };
                             break '__c558;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -24738,12 +23509,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                             };
                             break '__c562;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -24839,12 +23605,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                             };
                             break '__c566;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -24955,12 +23716,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                     };
                                     break '__c571;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_a).bucket_size = 0 as u64 };
@@ -24980,12 +23736,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c572;
                                     }
                                     '__b573: loop {
@@ -25057,12 +23808,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -25173,12 +23919,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                         }
                                         if !(0 != 0) { break '__b573; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c572;
                                 }
                             }
@@ -25239,12 +23980,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -25437,12 +24173,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                     };
                                     break '__c581;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_a).bucket_size = 0 as u64 };
@@ -25462,12 +24193,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c582;
                                     }
                                     '__b583: loop {
@@ -25539,12 +24265,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -25655,12 +24376,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                         }
                                         if !(0 != 0) { break '__b583; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c582;
                                 }
                             }
@@ -25721,12 +24437,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -25919,12 +24630,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                     };
                                     break '__c591;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_a).bucket_size = 0 as u64 };
@@ -25944,12 +24650,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c592;
                                     }
                                     '__b593: loop {
@@ -26021,12 +24722,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -26137,12 +24833,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                         }
                                         if !(0 != 0) { break '__b593; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c592;
                                 }
                             }
@@ -26203,12 +24894,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -26401,12 +25087,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                     };
                                     break '__c601;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -26426,12 +25107,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c602;
                                     }
                                     '__b603: loop {
@@ -26503,12 +25179,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -26619,12 +25290,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                         }
                                         if !(0 != 0) { break '__b603; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c602;
                                 }
                             }
@@ -26685,12 +25351,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -26883,12 +25544,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                     };
                                     break '__c611;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -26908,12 +25564,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c612;
                                     }
                                     '__b613: loop {
@@ -26985,12 +25636,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -27101,12 +25747,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                         }
                                         if !(0 != 0) { break '__b613; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c612;
                                 }
                             }
@@ -27167,12 +25808,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -27365,12 +26001,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                     };
                                     break '__c621;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -27390,12 +26021,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c622;
                                     }
                                     '__b623: loop {
@@ -27467,12 +26093,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -27583,12 +26204,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                         }
                                         if !(0 != 0) { break '__b623; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c622;
                                 }
                             }
@@ -27649,12 +26265,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -27871,12 +26482,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         };
                                                         break '__c633;
                                                     }
-                                                    {
-                                                        let __p = &mut i;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    i = i.wrapping_add(1);
                                                 }
                                             }
                                             unsafe { (*&mut cset_result).bucket_size = 0 as u64 };
@@ -27896,12 +26502,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             }).pi
                                                             };
                                                         if pi == 0 || pi == -1 {
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c634;
                                                         }
                                                         '__b635: loop {
@@ -27973,12 +26574,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             index =
                                                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                            {
-                                                                                let __p = &mut iteration;
-                                                                                let __t = *__p;
-                                                                                *__p = (*__p).wrapping_add(1);
-                                                                                __t
-                                                                            };
+                                                                            iteration = iteration.wrapping_add(1);
                                                                             if unsafe {
                                                                                             (*unsafe {
                                                                                                             &mut *unsafe {
@@ -28089,12 +26685,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                             }
                                                             if !(0 != 0) { break '__b635; }
                                                         }
-                                                        {
-                                                            let __p = &mut current_index;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        current_index = current_index.wrapping_add(1);
                                                         break '__c634;
                                                     }
                                                 }
@@ -28166,12 +26757,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                     (*unsafe {
                                                                                     &mut *unsafe {
@@ -28263,12 +26849,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                         }
                         break '__c628;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             {
@@ -28396,12 +26977,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         };
                                                         break '__c644;
                                                     }
-                                                    {
-                                                        let __p = &mut i;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    i = i.wrapping_add(1);
                                                 }
                                             }
                                             unsafe { (*&mut cset_result).bucket_size = 0 as u64 };
@@ -28421,12 +26997,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             }).pi
                                                             };
                                                         if pi == 0 || pi == -1 {
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c645;
                                                         }
                                                         '__b646: loop {
@@ -28498,12 +27069,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             index =
                                                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                            {
-                                                                                let __p = &mut iteration;
-                                                                                let __t = *__p;
-                                                                                *__p = (*__p).wrapping_add(1);
-                                                                                __t
-                                                                            };
+                                                                            iteration = iteration.wrapping_add(1);
                                                                             if unsafe {
                                                                                             (*unsafe {
                                                                                                             &mut *unsafe {
@@ -28614,12 +27180,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                             }
                                                             if !(0 != 0) { break '__b646; }
                                                         }
-                                                        {
-                                                            let __p = &mut current_index;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        current_index = current_index.wrapping_add(1);
                                                         break '__c645;
                                                     }
                                                 }
@@ -28691,12 +27252,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                     (*unsafe {
                                                                                     &mut *unsafe {
@@ -28788,12 +27344,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                         }
                         break '__c639;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c627;
@@ -28912,12 +27463,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                     };
                                     break '__c654;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_int_b).bucket_size = 0 as u64 };
@@ -28937,12 +27483,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c655;
                                     }
                                     '__b656: loop {
@@ -29014,12 +27555,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -29130,12 +27666,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                         }
                                         if !(0 != 0) { break '__b656; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c655;
                                 }
                             }
@@ -29196,12 +27727,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -29418,12 +27944,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         };
                                                         break '__c666;
                                                     }
-                                                    {
-                                                        let __p = &mut i;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    i = i.wrapping_add(1);
                                                 }
                                             }
                                             unsafe { (*&mut cset_result).bucket_size = 0 as u64 };
@@ -29443,12 +27964,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             }).pi
                                                             };
                                                         if pi == 0 || pi == -1 {
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c667;
                                                         }
                                                         '__b668: loop {
@@ -29520,12 +28036,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             index =
                                                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                            {
-                                                                                let __p = &mut iteration;
-                                                                                let __t = *__p;
-                                                                                *__p = (*__p).wrapping_add(1);
-                                                                                __t
-                                                                            };
+                                                                            iteration = iteration.wrapping_add(1);
                                                                             if unsafe {
                                                                                             (*unsafe {
                                                                                                             &mut *unsafe {
@@ -29636,12 +28147,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                             }
                                                             if !(0 != 0) { break '__b668; }
                                                         }
-                                                        {
-                                                            let __p = &mut current_index;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        current_index = current_index.wrapping_add(1);
                                                         break '__c667;
                                                     }
                                                 }
@@ -29713,12 +28219,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                     (*unsafe {
                                                                                     &mut *unsafe {
@@ -29810,12 +28311,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                         }
                         break '__c661;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             {
@@ -29943,12 +28439,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                         };
                                                         break '__c677;
                                                     }
-                                                    {
-                                                        let __p = &mut i;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    i = i.wrapping_add(1);
                                                 }
                                             }
                                             unsafe { (*&mut cset_result).bucket_size = 0 as u64 };
@@ -29968,12 +28459,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             }).pi
                                                             };
                                                         if pi == 0 || pi == -1 {
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c678;
                                                         }
                                                         '__b679: loop {
@@ -30045,12 +28531,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                                             index =
                                                                                 (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                         u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                            {
-                                                                                let __p = &mut iteration;
-                                                                                let __t = *__p;
-                                                                                *__p = (*__p).wrapping_add(1);
-                                                                                __t
-                                                                            };
+                                                                            iteration = iteration.wrapping_add(1);
                                                                             if unsafe {
                                                                                             (*unsafe {
                                                                                                             &mut *unsafe {
@@ -30161,12 +28642,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                             }
                                                             if !(0 != 0) { break '__b679; }
                                                         }
-                                                        {
-                                                            let __p = &mut current_index;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        current_index = current_index.wrapping_add(1);
                                                         break '__c678;
                                                     }
                                                 }
@@ -30238,12 +28714,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                     (*unsafe {
                                                                                     &mut *unsafe {
@@ -30335,12 +28806,7 @@ pub(crate) extern "C" fn test__cset_union() -> () {
                         }
                         break '__c672;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c660;
@@ -30450,12 +28916,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                             };
                             break '__c686;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -30540,12 +29001,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                             };
                             break '__c690;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -30652,12 +29108,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                     };
                                     break '__c695;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_a).bucket_size = 0 as u64 };
@@ -30677,12 +29128,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c696;
                                     }
                                     '__b697: loop {
@@ -30754,12 +29200,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -30868,12 +29309,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                         }
                                         if !(0 != 0) { break '__b697; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c696;
                                 }
                             }
@@ -30929,12 +29365,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -31121,12 +29552,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                     };
                                     break '__c705;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_a).bucket_size = 0 as u64 };
@@ -31146,12 +29572,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c706;
                                     }
                                     '__b707: loop {
@@ -31223,12 +29644,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -31337,12 +29753,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                         }
                                         if !(0 != 0) { break '__b707; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c706;
                                 }
                             }
@@ -31398,12 +29809,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -31590,12 +29996,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                     };
                                     break '__c715;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -31615,12 +30016,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c716;
                                     }
                                     '__b717: loop {
@@ -31692,12 +30088,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -31806,12 +30197,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                         }
                                         if !(0 != 0) { break '__b717; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c716;
                                 }
                             }
@@ -31867,12 +30253,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -32059,12 +30440,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                     };
                                     break '__c725;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -32084,12 +30460,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c726;
                                     }
                                     '__b727: loop {
@@ -32161,12 +30532,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -32275,12 +30641,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                         }
                                         if !(0 != 0) { break '__b727; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c726;
                                 }
                             }
@@ -32336,12 +30697,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -32505,12 +30861,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -32583,12 +30934,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                         }
                         break '__c732;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c731;
@@ -32701,12 +31047,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                     };
                                     break '__c740;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -32726,12 +31067,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c741;
                                     }
                                     '__b742: loop {
@@ -32803,12 +31139,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -32917,12 +31248,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                         }
                                         if !(0 != 0) { break '__b742; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c741;
                                 }
                             }
@@ -32978,12 +31304,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -33146,12 +31467,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -33224,12 +31540,7 @@ pub(crate) extern "C" fn test__cset_disjoint() -> () {
                         }
                         break '__c747;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c746;
@@ -33335,12 +31646,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                             };
                             break '__c754;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -33425,12 +31731,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                             };
                             break '__c758;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -33517,12 +31818,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                             };
                             break '__c762;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -33604,12 +31900,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -33777,12 +32068,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                             };
                                                             break '__c772;
                                                         }
-                                                        {
-                                                            let __p = &mut i;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        i = i.wrapping_add(1);
                                                     }
                                                 }
                                                 unsafe { (*&mut result).bucket_size = 0 as u64 };
@@ -33802,12 +32088,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 }).pi
                                                                 };
                                                             if pi == 0 || pi == -1 {
-                                                                {
-                                                                    let __p = &mut current_index;
-                                                                    let __t = *__p;
-                                                                    *__p = (*__p).wrapping_add(1);
-                                                                    __t
-                                                                };
+                                                                current_index = current_index.wrapping_add(1);
                                                                 break '__c773;
                                                             }
                                                             '__b774: loop {
@@ -33879,12 +32160,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 index =
                                                                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                                {
-                                                                                    let __p = &mut iteration;
-                                                                                    let __t = *__p;
-                                                                                    *__p = (*__p).wrapping_add(1);
-                                                                                    __t
-                                                                                };
+                                                                                iteration = iteration.wrapping_add(1);
                                                                                 if unsafe {
                                                                                                 (*unsafe {
                                                                                                                 &mut *unsafe {
@@ -33993,12 +32269,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                 }
                                                                 if !(0 != 0) { break '__b774; }
                                                             }
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c773;
                                                         }
                                                     }
@@ -34063,12 +32334,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -34159,12 +32425,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                         }
                         break '__c764;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c763;
@@ -34279,12 +32540,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c782;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_a).bucket_size = 0 as u64 };
@@ -34304,12 +32560,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c783;
                                     }
                                     '__b784: loop {
@@ -34381,12 +32632,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -34495,12 +32741,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b784; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c783;
                                 }
                             }
@@ -34556,12 +32797,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -34749,12 +32985,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c792;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_a).bucket_size = 0 as u64 };
@@ -34774,12 +33005,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c793;
                                     }
                                     '__b794: loop {
@@ -34851,12 +33077,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -34965,12 +33186,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b794; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c793;
                                 }
                             }
@@ -35026,12 +33242,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -35219,12 +33430,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c802;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_a).bucket_size = 0 as u64 };
@@ -35244,12 +33450,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c803;
                                     }
                                     '__b804: loop {
@@ -35321,12 +33522,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -35435,12 +33631,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b804; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c803;
                                 }
                             }
@@ -35496,12 +33687,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -35689,12 +33875,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c812;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -35714,12 +33895,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c813;
                                     }
                                     '__b814: loop {
@@ -35791,12 +33967,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -35905,12 +34076,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b814; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c813;
                                 }
                             }
@@ -35966,12 +34132,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -36159,12 +34320,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c822;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -36184,12 +34340,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c823;
                                     }
                                     '__b824: loop {
@@ -36261,12 +34412,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -36375,12 +34521,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b824; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c823;
                                 }
                             }
@@ -36436,12 +34577,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -36629,12 +34765,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c832;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -36654,12 +34785,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c833;
                                     }
                                     '__b834: loop {
@@ -36731,12 +34857,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -36845,12 +34966,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b834; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c833;
                                 }
                             }
@@ -36906,12 +35022,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -37073,12 +35184,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -37246,12 +35352,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                             };
                                                             break '__c847;
                                                         }
-                                                        {
-                                                            let __p = &mut i;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        i = i.wrapping_add(1);
                                                     }
                                                 }
                                                 unsafe { (*&mut result).bucket_size = 0 as u64 };
@@ -37271,12 +35372,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 }).pi
                                                                 };
                                                             if pi == 0 || pi == -1 {
-                                                                {
-                                                                    let __p = &mut current_index;
-                                                                    let __t = *__p;
-                                                                    *__p = (*__p).wrapping_add(1);
-                                                                    __t
-                                                                };
+                                                                current_index = current_index.wrapping_add(1);
                                                                 break '__c848;
                                                             }
                                                             '__b849: loop {
@@ -37348,12 +35444,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 index =
                                                                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                                {
-                                                                                    let __p = &mut iteration;
-                                                                                    let __t = *__p;
-                                                                                    *__p = (*__p).wrapping_add(1);
-                                                                                    __t
-                                                                                };
+                                                                                iteration = iteration.wrapping_add(1);
                                                                                 if unsafe {
                                                                                                 (*unsafe {
                                                                                                                 &mut *unsafe {
@@ -37462,12 +35553,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                 }
                                                                 if !(0 != 0) { break '__b849; }
                                                             }
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c848;
                                                         }
                                                     }
@@ -37532,12 +35618,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -37628,12 +35709,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                         }
                         break '__c839;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c838;
@@ -37694,12 +35770,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -37818,12 +35889,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -37942,12 +36008,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                             (*unsafe {
                                                             &mut *unsafe {
@@ -38097,12 +36158,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                             };
                             break '__c865;
                         }
-                        {
-                            let __p = &mut i;
-                            let __t = *__p;
-                            *__p = (*__p).wrapping_add(1);
-                            __t
-                        };
+                        i = i.wrapping_add(1);
                     }
                 }
             }
@@ -38210,12 +36266,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c870;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -38235,12 +36286,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c871;
                                     }
                                     '__b872: loop {
@@ -38312,12 +36358,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -38426,12 +36467,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b872; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c871;
                                 }
                             }
@@ -38487,12 +36523,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -38680,12 +36711,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                     };
                                     break '__c880;
                                 }
-                                {
-                                    let __p = &mut i;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                i = i.wrapping_add(1);
                             }
                         }
                         unsafe { (*&mut cset_b).bucket_size = 0 as u64 };
@@ -38705,12 +36731,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         }).pi
                                         };
                                     if pi == 0 || pi == -1 {
-                                        {
-                                            let __p = &mut current_index;
-                                            let __t = *__p;
-                                            *__p = (*__p).wrapping_add(1);
-                                            __t
-                                        };
+                                        current_index = current_index.wrapping_add(1);
                                         break '__c881;
                                     }
                                     '__b882: loop {
@@ -38782,12 +36803,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -38896,12 +36912,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                         }
                                         if !(0 != 0) { break '__b882; }
                                     }
-                                    {
-                                        let __p = &mut current_index;
-                                        let __t = *__p;
-                                        *__p = (*__p).wrapping_add(1);
-                                        __t
-                                    };
+                                    current_index = current_index.wrapping_add(1);
                                     break '__c881;
                                 }
                             }
@@ -38957,12 +36968,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                 index =
                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                {
-                                    let __p = &mut iteration;
-                                    let __t = *__p;
-                                    *__p = (*__p).wrapping_add(1);
-                                    __t
-                                };
+                                iteration = iteration.wrapping_add(1);
                                 if unsafe {
                                                 (*unsafe {
                                                                 &mut *unsafe {
@@ -39124,12 +37130,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -39297,12 +37298,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                             };
                                                             break '__c895;
                                                         }
-                                                        {
-                                                            let __p = &mut i;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        i = i.wrapping_add(1);
                                                     }
                                                 }
                                                 unsafe { (*&mut result).bucket_size = 0 as u64 };
@@ -39322,12 +37318,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 }).pi
                                                                 };
                                                             if pi == 0 || pi == -1 {
-                                                                {
-                                                                    let __p = &mut current_index;
-                                                                    let __t = *__p;
-                                                                    *__p = (*__p).wrapping_add(1);
-                                                                    __t
-                                                                };
+                                                                current_index = current_index.wrapping_add(1);
                                                                 break '__c896;
                                                             }
                                                             '__b897: loop {
@@ -39399,12 +37390,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 index =
                                                                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                                {
-                                                                                    let __p = &mut iteration;
-                                                                                    let __t = *__p;
-                                                                                    *__p = (*__p).wrapping_add(1);
-                                                                                    __t
-                                                                                };
+                                                                                iteration = iteration.wrapping_add(1);
                                                                                 if unsafe {
                                                                                                 (*unsafe {
                                                                                                                 &mut *unsafe {
@@ -39513,12 +37499,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                 }
                                                                 if !(0 != 0) { break '__b897; }
                                                             }
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c896;
                                                         }
                                                     }
@@ -39583,12 +37564,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -39679,12 +37655,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                         }
                         break '__c887;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c886;
@@ -39773,12 +37744,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                     index =
                                                         (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                 u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                    {
-                                                        let __p = &mut iteration;
-                                                        let __t = *__p;
-                                                        *__p = (*__p).wrapping_add(1);
-                                                        __t
-                                                    };
+                                                    iteration = iteration.wrapping_add(1);
                                                     if unsafe {
                                                                 (*unsafe {
                                                                                 &mut *unsafe {
@@ -39946,12 +37912,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                             };
                                                             break '__c910;
                                                         }
-                                                        {
-                                                            let __p = &mut i;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        i = i.wrapping_add(1);
                                                     }
                                                 }
                                                 unsafe { (*&mut result).bucket_size = 0 as u64 };
@@ -39971,12 +37932,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 }).pi
                                                                 };
                                                             if pi == 0 || pi == -1 {
-                                                                {
-                                                                    let __p = &mut current_index;
-                                                                    let __t = *__p;
-                                                                    *__p = (*__p).wrapping_add(1);
-                                                                    __t
-                                                                };
+                                                                current_index = current_index.wrapping_add(1);
                                                                 break '__c911;
                                                             }
                                                             '__b912: loop {
@@ -40048,12 +38004,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                                 index =
                                                                                     (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                                             u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                                                {
-                                                                                    let __p = &mut iteration;
-                                                                                    let __t = *__p;
-                                                                                    *__p = (*__p).wrapping_add(1);
-                                                                                    __t
-                                                                                };
+                                                                                iteration = iteration.wrapping_add(1);
                                                                                 if unsafe {
                                                                                                 (*unsafe {
                                                                                                                 &mut *unsafe {
@@ -40162,12 +38113,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                                 }
                                                                 if !(0 != 0) { break '__b912; }
                                                             }
-                                                            {
-                                                                let __p = &mut current_index;
-                                                                let __t = *__p;
-                                                                *__p = (*__p).wrapping_add(1);
-                                                                __t
-                                                            };
+                                                            current_index = current_index.wrapping_add(1);
                                                             break '__c911;
                                                         }
                                                     }
@@ -40232,12 +38178,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                                                         index =
                                                             (h1.wrapping_add(iteration.wrapping_sub(1 as
                                                                                     u64).wrapping_mul(h2)) % cap as CsetU64) as u64;
-                                                        {
-                                                            let __p = &mut iteration;
-                                                            let __t = *__p;
-                                                            *__p = (*__p).wrapping_add(1);
-                                                            __t
-                                                        };
+                                                        iteration = iteration.wrapping_add(1);
                                                         if unsafe {
                                                                         (*unsafe {
                                                                                         &mut *unsafe {
@@ -40328,12 +38269,7 @@ pub(crate) extern "C" fn test__cset_difference() -> () {
                         }
                         break '__c902;
                     }
-                    {
-                        let __p = &mut i;
-                        let __t = *__p;
-                        *__p = (*__p).wrapping_add(1);
-                        __t
-                    };
+                    i = i.wrapping_add(1);
                 }
             }
             break '__c901;
@@ -40382,6 +38318,7 @@ pub(crate) extern "C" fn __main_inner() -> i32 {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct CsetValueIntN14csetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40389,6 +38326,7 @@ pub(crate) struct CsetValueIntN14csetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct BucketsIntN11bucketsInt {
     pub(crate) e: *mut CsetValueIntN14csetValueInt,
     pub(crate) size: u64,
@@ -40416,6 +38354,7 @@ pub(crate) type CsetIntT = CsetIntN8csetInt;
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetAddCsetValueIntN29testCsetAddCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40423,6 +38362,7 @@ pub(crate) struct TestCsetAddCsetValueIntN29testCsetAddCsetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetAddBucketsIntN26testCsetAddBucketsInt {
     pub(crate) e: *mut TestCsetAddCsetValueIntN29testCsetAddCsetValueInt,
     pub(crate) size: u64,
@@ -40450,6 +38390,7 @@ pub(crate) type TestCsetAddCsetIntT = TestCsetAddCsetIntN23testCsetAddCsetInt;
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetContainsCsetValueIntN34testCsetContainsCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40457,6 +38398,7 @@ pub(crate) struct TestCsetContainsCsetValueIntN34testCsetContainsCsetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetContainsBucketsIntN31testCsetContainsBucketsInt {
     pub(crate) e: *mut TestCsetContainsCsetValueIntN34testCsetContainsCsetValueInt,
     pub(crate) size: u64,
@@ -40485,6 +38427,7 @@ pub(crate) type TestCsetContainsCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetIterationCsetValueIntN35testCsetIterationCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40492,6 +38435,7 @@ pub(crate) struct TestCsetIterationCsetValueIntN35testCsetIterationCsetValueInt 
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetIterationBucketsIntN32testCsetIterationBucketsInt {
     pub(crate) e: *mut TestCsetIterationCsetValueIntN35testCsetIterationCsetValueInt,
     pub(crate) size: u64,
@@ -40520,6 +38464,7 @@ pub(crate) type TestCsetIterationCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct CsetIteratorCsetIntTN24csetIteratorCsetIntT {
     pub(crate) c: *mut TestCsetIterationCsetIntN29testCsetIterationCsetInt,
     pub(crate) current_count: u64,
@@ -40530,6 +38475,7 @@ pub(crate) type IteratorT = CsetIteratorCsetIntTN24csetIteratorCsetIntT;
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetUniqueCsetValueIntN32testCsetUniqueCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40537,6 +38483,7 @@ pub(crate) struct TestCsetUniqueCsetValueIntN32testCsetUniqueCsetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetUniqueBucketsIntN29testCsetUniqueBucketsInt {
     pub(crate) e: *mut TestCsetUniqueCsetValueIntN32testCsetUniqueCsetValueInt,
     pub(crate) size: u64,
@@ -40565,6 +38512,7 @@ pub(crate) type TestCsetUniqueCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct CsetValueNodeN15csetValueNode {
     pub(crate) pi: i32,
     pub(crate) elem: Node,
@@ -40572,6 +38520,7 @@ pub(crate) struct CsetValueNodeN15csetValueNode {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct BucketsNodeN12bucketsNode {
     pub(crate) e: *mut CsetValueNodeN15csetValueNode,
     pub(crate) size: u64,
@@ -40599,6 +38548,7 @@ pub(crate) type CsetNodeT = CsetNodeN9csetNode;
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetRemoveCsetValueIntN32testCsetRemoveCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40606,6 +38556,7 @@ pub(crate) struct TestCsetRemoveCsetValueIntN32testCsetRemoveCsetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetRemoveBucketsIntN29testCsetRemoveBucketsInt {
     pub(crate) e: *mut TestCsetRemoveCsetValueIntN32testCsetRemoveCsetValueInt,
     pub(crate) size: u64,
@@ -40634,6 +38585,7 @@ pub(crate) type TestCsetRemoveCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetRemoveCsetIteratorCsetIntTN42testCsetRemoveCsetIteratorCsetIntT {
     pub(crate) c: *mut TestCsetRemoveCsetIntN26testCsetRemoveCsetInt,
     pub(crate) current_count: u64,
@@ -40645,6 +38597,7 @@ pub(crate) type TestCsetRemoveIteratorT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetResizeCsetValueIntN32testCsetResizeCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40652,6 +38605,7 @@ pub(crate) struct TestCsetResizeCsetValueIntN32testCsetResizeCsetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetResizeBucketsIntN29testCsetResizeBucketsInt {
     pub(crate) e: *mut TestCsetResizeCsetValueIntN32testCsetResizeCsetValueInt,
     pub(crate) size: u64,
@@ -40680,6 +38634,7 @@ pub(crate) type TestCsetResizeCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestDefaultBytesComparatorCsetValueIntN45testDefaultBytesComparatorCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40687,6 +38642,7 @@ pub(crate) struct TestDefaultBytesComparatorCsetValueIntN45testDefaultBytesCompa
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestDefaultBytesComparatorBucketsIntN42testDefaultBytesComparatorBucketsInt {
     pub(crate) e: *mut TestDefaultBytesComparatorCsetValueIntN45testDefaultBytesComparatorCsetValueInt,
     pub(crate) size: u64,
@@ -40715,6 +38671,7 @@ pub(crate) type TestDefaultBytesComparatorCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCustomComparatorCsetValueNodeN39testCustomComparatorCsetValueNode {
     pub(crate) pi: i32,
     pub(crate) elem: Node,
@@ -40722,6 +38679,7 @@ pub(crate) struct TestCustomComparatorCsetValueNodeN39testCustomComparatorCsetVa
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCustomComparatorBucketsNodeN36testCustomComparatorBucketsNode {
     pub(crate) e: *mut TestCustomComparatorCsetValueNodeN39testCustomComparatorCsetValueNode,
     pub(crate) size: u64,
@@ -40750,6 +38708,7 @@ pub(crate) type TestCustomComparatorCsetNodeT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetClearCsetValueIntN31testCsetClearCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40757,6 +38716,7 @@ pub(crate) struct TestCsetClearCsetValueIntN31testCsetClearCsetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetClearBucketsIntN28testCsetClearBucketsInt {
     pub(crate) e: *mut TestCsetClearCsetValueIntN31testCsetClearCsetValueInt,
     pub(crate) size: u64,
@@ -40785,6 +38745,7 @@ pub(crate) type TestCsetClearCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetIntersectionCsetValueIntN38testCsetIntersectionCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40792,6 +38753,7 @@ pub(crate) struct TestCsetIntersectionCsetValueIntN38testCsetIntersectionCsetVal
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetIntersectionBucketsIntN35testCsetIntersectionBucketsInt {
     pub(crate) e: *mut TestCsetIntersectionCsetValueIntN38testCsetIntersectionCsetValueInt,
     pub(crate) size: u64,
@@ -40820,6 +38782,7 @@ pub(crate) type TestCsetIntersectionCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetUnionCsetValueIntN31testCsetUnionCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40827,6 +38790,7 @@ pub(crate) struct TestCsetUnionCsetValueIntN31testCsetUnionCsetValueInt {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetUnionBucketsIntN28testCsetUnionBucketsInt {
     pub(crate) e: *mut TestCsetUnionCsetValueIntN31testCsetUnionCsetValueInt,
     pub(crate) size: u64,
@@ -40855,6 +38819,7 @@ pub(crate) type TestCsetUnionCsetIntT =
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct CsetValueCharN15csetValueChar {
     pub(crate) pi: i32,
     pub(crate) elem: i8,
@@ -40862,6 +38827,7 @@ pub(crate) struct CsetValueCharN15csetValueChar {
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct BucketsCharN12bucketsChar {
     pub(crate) e: *mut CsetValueCharN15csetValueChar,
     pub(crate) size: u64,
@@ -40889,6 +38855,7 @@ pub(crate) type CsetCharT = CsetCharN9csetChar;
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetDifferenceCsetValueIntN36testCsetDifferenceCsetValueInt {
     pub(crate) pi: i32,
     pub(crate) elem: i32,
@@ -40896,6 +38863,7 @@ pub(crate) struct TestCsetDifferenceCsetValueIntN36testCsetDifferenceCsetValueIn
 
 #[repr(C)]
 #[derive(Copy, Clone)]
+#[derive(Default)]
 pub(crate) struct TestCsetDifferenceBucketsIntN33testCsetDifferenceBucketsInt {
     pub(crate) e: *mut TestCsetDifferenceCsetValueIntN36testCsetDifferenceCsetValueInt,
     pub(crate) size: u64,
